@@ -1,0 +1,19 @@
+# Dependências
+**/node_modules
+
+# Expo
+**/.expo
+**/dist
+**/.expo-shared
+
+# Build nativo
+**/android
+**/ios
+
+# Ambiente local
+**/.env
+**/.env.local
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
